@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Fork In The Road — Bend, Oregon's premier classic rock cover band. Book us for your next event.">
+  <title>Fork In The Road | Bend, OR Cover Band</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600&family=Raleway:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">Fork In The Road</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#music">Music</a></li>
+        <li><a href="#shows">Shows</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking" class="nav__cta">Book Us</a></li>
+        <li class="nav__social-group">
+          <a href="https://www.facebook.com/profile.php?id=61578784478980" class="nav__social" aria-label="Facebook"
+            target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/fork_in_the_road_band/" class="nav__social" aria-label="Instagram"
+            target="_blank" rel="noopener">Instagram</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <p class="hero__location">&#9670; Bend, Oregon &#9670;</p>
+      <h1 class="hero__title">Fork In<br>The Road</h1>
+      <p class="hero__tagline">Where the road splits &mdash; the music starts</p>
+      <div class="hero__ctas">
+        <a href="#shows" class="btn btn--primary">See Shows</a>
+        <a href="#booking" class="btn btn--outline">Book Us</a>
+      </div>
+    </div>
+    <div class="hero__fog"></div>
+
+    <!-- Pine tree silhouette — two layers for depth -->
+    <svg class="hero__treeline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 160" preserveAspectRatio="none"
+      aria-hidden="true">
+      <!-- Back row: lighter, smaller trees for depth -->
+      <path fill="#0a1a0c" opacity="0.75"
+        d="M0,160 L0,120 L15,70 L30,120 L52,52 L74,120 L94,82 L114,120 L136,58 L158,120 L178,72 L198,120 L218,48 L238,120 L258,78 L278,120 L298,60 L318,120 L340,42 L362,120 L382,76 L402,120 L422,55 L442,120 L462,68 L482,120 L500,88 L518,120 L538,52 L558,120 L578,66 L598,120 L618,44 L638,120 L658,76 L678,120 L698,58 L718,120 L738,82 L758,120 L778,50 L798,120 L818,66 L838,120 L858,55 L878,120 L898,78 L918,120 L938,48 L958,120 L978,70 L998,120 L1018,42 L1038,120 L1058,68 L1078,120 L1098,55 L1118,120 L1138,78 L1158,120 L1178,60 L1198,120 L1218,45 L1238,120 L1258,70 L1278,120 L1298,55 L1318,120 L1338,82 L1358,120 L1378,65 L1398,120 L1418,50 L1440,120 L1440,160 Z" />
+      <!-- Front row: tall, dark foreground trees -->
+      <path fill="#060e07"
+        d="M0,160 L0,135 L20,55 L40,135 L62,38 L84,135 L105,72 L126,135 L148,45 L170,135 L190,60 L210,135 L230,35 L250,135 L270,68 L290,135 L310,48 L330,135 L352,30 L374,135 L396,65 L418,135 L440,42 L462,135 L482,58 L502,135 L520,78 L538,135 L558,40 L578,135 L598,55 L618,135 L638,32 L658,135 L678,65 L698,135 L718,48 L738,135 L758,72 L778,135 L800,38 L822,135 L844,55 L866,135 L886,42 L906,135 L926,68 L946,135 L966,45 L986,135 L1008,30 L1030,135 L1052,58 L1074,135 L1096,42 L1118,135 L1138,68 L1158,135 L1178,50 L1198,135 L1220,35 L1242,135 L1264,60 L1286,135 L1308,45 L1330,135 L1350,72 L1370,135 L1390,55 L1410,135 L1425,40 L1440,135 L1440,160 Z" />
+    </svg>
+
+    <div class="hero__scroll-hint">scroll</div>
+  </section>
+
+  <!-- Mountain ridge divider -->
+  <div class="divider-mountains" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 70" preserveAspectRatio="none">
+      <path fill="#0d1511"
+        d="M0,70 L0,52 C72,52 100,18 180,22 C260,26 280,50 360,44 C440,38 460,10 548,14 C636,18 648,42 720,38 C792,34 812,8 900,12 C988,16 1000,44 1080,40 C1160,36 1180,18 1264,23 C1348,28 1360,54 1440,48 L1440,70 Z" />
+    </svg>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image">
+          <div class="photo-placeholder">[ Band Photo ]</div>
+        </div>
+        <div class="about__text">
+          <h2 class="section__title">The Band</h2>
+          <div class="title__divider"></div>
+          <p>Born out of a love for the classics and the wild spirit of the Pacific Northwest, <strong>Fork In The
+              Road</strong> brings the golden era of rock and roll to the stages of Central Oregon.</p>
+          <p>Based out of Bend, OR, we cover the legends — Zeppelin, Stones, Petty, Hendrix, Springsteen, and more —
+            with the raw energy these songs deserve. Whether it's a packed venue, a festival stage, or a backyard party
+            under the pines, we show up and we deliver.</p>
+          <p>Life's full of crossroads. We're the band you want playing at yours.</p>
+          <div class="about__tags">
+            <span class="tag">Classic Rock</span>
+            <span class="tag">90s</span>
+            <span class="tag">Deep Tracks</span>
+            <span class="tag">Bend, OR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <section class="section music" id="music">
+    <div class="container">
+      <h2 class="section__title section__title--center">What We Play</h2>
+      <div class="title__divider title__divider--center"></div>
+      <p class="section__sub">We cover the bands that built rock and roll. Here's a taste of what you'll hear.</p>
+      <div class="music__grid">
+        <div class="music__card">
+          <div class="music__album-grid">
+            <div class="music__album-cell"><img src="albums/classics-1.jpg" alt="Tom Petty" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/classics-2.jpg" alt="The Doors" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/classics-3.jpg" alt="Creedence" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/classics-4.jpg" alt="Lynyrd Skynyrd" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+          </div>
+          <div class="music__icon">&#9670;</div>
+          <h3>The Classics</h3>
+          <p>Tom Petty &middot; The Doors &middot; Creedence Clearwater Revival &middot; Lynyrd Skynyrd</p>
+        </div>
+        <div class="music__card">
+          <div class="music__album-grid">
+            <div class="music__album-cell"><img src="albums/nineties-1.jpg" alt="Pearl Jam" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/nineties-2.jpg" alt="Alice In Chains" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/nineties-3.jpg" alt="Dave Grohl" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/nineties-4.jpg" alt="The Black Crowes" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+          </div>
+          <div class="music__icon">&#9670;</div>
+          <h3>The 90s</h3>
+          <p>Pearl Jam &middot; Alice In Chains &middot; Dave Grohl &middot; The Black Crowes</p>
+        </div>
+        <div class="music__card">
+          <div class="music__album-grid">
+            <div class="music__album-cell"><img src="albums/deepcuts-1.jpg" alt="Metallica" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/deepcuts-2.jpg" alt="AC/DC" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/deepcuts-3.jpg" alt="Van Halen" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+            <div class="music__album-cell"><img src="albums/deepcuts-4.jpg" alt="Bryan Adams" class="music__album-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="music__album-placeholder">&#9835;</div></div>
+          </div>
+          <div class="music__icon">&#9670;</div>
+          <h3>Deep Cuts</h3>
+          <p>Metallica &middot; AC/DC &middot; Van Halen &middot; Bryan Adams</p>
+        </div>
+      </div>
+      <div class="music__embed">
+        <p class="music__embed-label">[ Replace with YouTube or Spotify embed ]</p>
+        <div class="music__embed-placeholder">&#9654; Live Performance Video</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWS -->
+  <section class="section shows" id="shows">
+    <div class="container">
+      <h2 class="section__title section__title--center">Upcoming Shows</h2>
+      <div class="title__divider title__divider--center"></div>
+      <div class="shows__list">
+
+        <div class="show-card">
+          <div class="show-card__date">
+            <span class="show-card__month">APR</span>
+            <span class="show-card__day">12</span>
+          </div>
+          <div class="show-card__info">
+            <h3 class="show-card__venue">Silver Moon Brewing</h3>
+            <p class="show-card__location">Bend, OR</p>
+            <p class="show-card__time">9:00 PM &mdash; Doors at 8:30</p>
+          </div>
+          <a href="#" class="btn btn--small">Tickets</a>
+        </div>
+
+        <div class="show-card">
+          <div class="show-card__date">
+            <span class="show-card__month">APR</span>
+            <span class="show-card__day">26</span>
+          </div>
+          <div class="show-card__info">
+            <h3 class="show-card__venue">The Capitol</h3>
+            <p class="show-card__location">Bend, OR</p>
+            <p class="show-card__time">8:30 PM &mdash; Doors at 8:00</p>
+          </div>
+          <a href="#" class="btn btn--small">Tickets</a>
+        </div>
+
+        <div class="show-card">
+          <div class="show-card__date">
+            <span class="show-card__month">MAY</span>
+            <span class="show-card__day">10</span>
+          </div>
+          <div class="show-card__info">
+            <h3 class="show-card__venue">Dogwood Cocktail Cabin</h3>
+            <p class="show-card__location">Bend, OR</p>
+            <p class="show-card__time">9:00 PM &mdash; Doors at 8:30</p>
+          </div>
+          <a href="#" class="btn btn--small">Tickets</a>
+        </div>
+
+        <div class="show-card">
+          <div class="show-card__date">
+            <span class="show-card__month">MAY</span>
+            <span class="show-card__day">24</span>
+          </div>
+          <div class="show-card__info">
+            <h3 class="show-card__venue">Les Schwab Amphitheater</h3>
+            <p class="show-card__location">Bend, OR</p>
+            <p class="show-card__time">7:00 PM &mdash; Doors at 6:00</p>
+          </div>
+          <a href="#" class="btn btn--small">Tickets</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <h2 class="section__title section__title--center">Gallery</h2>
+      <div class="title__divider title__divider--center"></div>
+      <div class="gallery__grid">
+        <div class="gallery__item" data-index="0"><img src="Pictures/Barry.jpg" alt="Barry" loading="lazy"></div>
+        <div class="gallery__item" data-index="1"><img src="Pictures/Brian.jpg" alt="Brian" loading="lazy"></div>
+        <div class="gallery__item" data-index="2"><img src="Pictures/Jimmy.jpg" alt="Jimmy" loading="lazy"></div>
+        <div class="gallery__item" data-index="3"><img src="Pictures/Mark.jpg" alt="Mark" loading="lazy"></div>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox__close" id="lightboxClose">&#10005;</button>
+      <button class="lightbox__prev" id="lightboxPrev">&#8249;</button>
+      <div class="lightbox__content" id="lightboxContent"></div>
+      <button class="lightbox__next" id="lightboxNext">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <h2 class="section__title section__title--center">Book Fork In The Road</h2>
+      <div class="title__divider title__divider--center"></div>
+      <p class="section__sub">Weddings, festivals, private events, corporate gigs &mdash; we bring the rock. Fill out
+        the form or reach us directly.</p>
+      <div class="booking__grid">
+        <form class="booking__form" id="bookingForm">
+          <div class="form__group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="John Smith">
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form__group">
+            <label for="event-date">Event Date</label>
+            <input type="date" id="event-date" name="event-date">
+          </div>
+          <div class="form__group">
+            <label for="message">Tell Us About Your Event</label>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Venue, event type, expected attendance..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Inquiry</button>
+        </form>
+        <div class="booking__contact">
+          <div class="contact-card">
+            <h3>Get In Touch</h3>
+            <p>&#128205; Bend, Oregon</p>
+            <p>&#128231; <a href="mailto:forkintheroadbandor@gmail.com">forkintheroadbandor@gmail.com</a></p>
+            <div class="contact__social">
+              <a href="https://www.facebook.com/profile.php?id=61578784478980" class="social-link" aria-label="Facebook"
+                target="_blank" rel="noopener">Facebook</a>
+              <a href="https://www.instagram.com/fork_in_the_road_band/" class="social-link" aria-label="Instagram"
+                target="_blank" rel="noopener">Instagram</a>
+              <a href="#" class="social-link" aria-label="YouTube">YouTube</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__name">Fork In The Road</p>
+      <p class="footer__location">Bend, Oregon</p>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/profile.php?id=61578784478980" class="social-link" aria-label="Facebook"
+          target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/fork_in_the_road_band/" class="social-link" aria-label="Instagram"
+          target="_blank" rel="noopener">Instagram</a>
+        <a href="#" class="social-link" aria-label="YouTube">YouTube</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Fork In The Road. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
